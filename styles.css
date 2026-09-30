@@ -1,0 +1,166 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Sora", "Segoe UI", Arial, sans-serif;
+  background: rgba(0, 0, 0, 0.8);
+  background-image: radial-gradient(circle at 15% 10%, rgb(58, 47, 92) 0%, transparent 45%),
+                    radial-gradient(circle at 85% 90%, rgb(47, 63, 74) 0%, transparent 40%);
+  color: rgb(233, 226, 246);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: rgb(179, 157, 219);
+  letter-spacing: 0.02em;
+}
+
+header::before,
+header::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: rgb(74, 63, 107);
+}
+
+header span { padding: 0 0.25rem; }
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  padding: 1rem 1.25rem 3rem;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: rgb(28, 24, 40);
+  text-decoration: none;
+  background: rgb(179, 157, 219);
+  border-radius: 999px;
+  transition: background 0.25s, color 0.25s;
+}
+
+.boton:hover,
+.boton:focus-visible {
+  background: rgb(201, 160, 192);
+  animation: agitar 0.5s ease-in-out;
+}
+
+@keyframes agitar {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  20% { transform: translateX(-4px) rotate(-3deg); }
+  40% { transform: translateX(4px) rotate(3deg); }
+  60% { transform: translateX(-3px) rotate(-2deg); }
+  80% { transform: translateX(3px) rotate(2deg); }
+}
+
+#proyectos {
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+#proyectos h2 { color: rgb(201, 160, 192); }
+
+@media (prefers-reduced-motion: reduce) {
+  .boton:hover, .boton:focus-visible { animation: none; }
+}
+
+.tarjeta {
+  width: 100%;
+  max-width: 760px;
+  padding: 3rem;
+  background: rgb(42, 35, 64);
+  border: 2px solid rgb(74, 63, 107);
+  border-radius: 32px;
+  box-shadow: 0 0 0 8px rgba(179, 157, 219, 0.08), 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.tarjeta h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.1;
+  color: rgb(233, 226, 246);
+}
+
+.carrera {
+  display: inline-block;
+  margin: 0 0 1.75rem;
+  padding: 0.4rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgb(28, 24, 40);
+  background: rgb(147, 189, 179);
+  border-radius: 999px;
+}
+
+.tarjeta h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  color: rgb(201, 160, 192);
+}
+
+.resumen {
+  margin: 0;
+  max-width: 62ch;
+  color: rgb(184, 172, 208);
+}
+
+footer {
+  padding: 1.25rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgb(184, 172, 208);
+}
+
+@media (max-width: 520px) {
+  .tarjeta { padding: 2rem 1.5rem; border-radius: 24px; }
+}
+
+.proyecto {
+  overflow: hidden;
+  background: rgb(42, 35, 64);
+  border: 2px solid rgb(74, 63, 107);
+  border-radius: 32px;
+}
+
+.proyecto model-viewer {
+  display: block;
+  width: 100%;
+  height: 420px;
+  background: rgb(28, 24, 40);
+}
+
+.proyecto-info { padding: 1.75rem 2rem 2rem; }
+
+.proyecto-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.4rem;
+  color: rgb(233, 226, 246);
+}
+
+.proyecto-info small { color: rgb(147, 189, 179); }
+
+@media (max-width: 520px) {
+  .proyecto { border-radius: 24px; }
+  .proyecto model-viewer { height: 320px; }
+  .proyecto-info { padding: 1.5rem; }
+}

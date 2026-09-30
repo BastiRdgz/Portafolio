@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bastian Rodriguez Moya | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header>
+    <span>Portafolio</span>
+  </header>
+
+  <main>
+    <section class="tarjeta">
+      <h1>Bastian Rodriguez Moya</h1>
+      <p class="carrera">Ingeniería en Realidad Virtual y Diseño de Juegos Digitales</p>
+      <article>
+        <h2>Sobre mí</h2>
+        <p class="resumen">
+            Me interesa el desarrollo de videojuegos, la programación y el arte 3D.
+            Actualmente cursando la carrera de Ingeniería en Realidad Virtual y Diseño de Juegos Digitales en la Universidad Bernardo O'Higgins.
+        </p>
+        <p class="resumen">
+            Busco oportunidades para aplicar mis conocimientos y habilidades en proyectos desafiantes.
+        </p>
+      </article>
+    </section>
+    <a class="boton" href="#proyectos">Mis proyectos</a>
+  </main>
+  
+  <section id="proyectos">
+    <h2>Mis proyectos</h2>
+    <article class="proyecto">
+      <model-viewer
+        src="modelo.glb"
+        alt="Modelo 3D del personaje con retopología"
+        camera-controls
+        auto-rotate
+        shadow-intensity="1"
+        loading="lazy">
+      </model-viewer>
+      <div class="proyecto-info">
+        <h3>Retopología</h3>
+        <p class="resumen">Usando un modelo con muchos polígonos,
+            reduje la cantidad de estos gracias a la técnica de la retopología,
+            manteniendo así el personaje casi sin perder sus detalles.</p>
+      </div>
+    </article>
+  </section>
+ 
+  <footer>
+    <small>2026 Bastian Rodriguez Moya</small>
+  </footer>
+</body>
+</html>
