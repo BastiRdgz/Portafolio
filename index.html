@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portafolio de Bastian Rodriguez — Artista 3D especializado en modelado hard-surface, props, entornos y optimización de assets para videojuegos en Blender y Unreal Engine."
+  />
+  <title>Bastian Rodriguez — Artista 3D &amp; Desarrollo de Videojuegos</title>
+
+  <!-- Google Fonts: Poppins (Títulos), DM Sans (Descripciones) y JetBrains Mono (Datos técnicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <script
+  type="module"
+  src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"
+></script>
+</head>
+<body>
+  <!-- =========================================================
+       NAVEGACIÓN FIJA (STICKY)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Bastian Rodriguez</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#perfil">Perfil</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONTENEDOR PRINCIPAL CON EJE VERTICAL CONTINUO
+       ========================================================= -->
+  <div class="page-frame">
+    <!-- Columna / línea guía que recorre toda la página -->
+    <div class="vertical-spine" aria-hidden="true"></div>
+
+    <main>
+      <!-- =====================================================
+           00 · HERO / PRESENTACIÓN CENTRADA Y FLOTANTE
+           ===================================================== -->
+      <section id="inicio" class="section hero-section">
+        <div class="spine-node spine-node--accent" aria-hidden="true">00</div>
+
+        <article class="hero-card">
+          <div class="hero-grid">
+            <!-- Marco para fotografía 4:5 -->
+            <div class="hero-photo-frame">
+                <img src="assets/img/44BEBE6C-317E-44A0-8E68-B3550865D8C5.jpg" alt="Retrato de Bastian Rodriguez" class="hero-photo" />
+              <div class="photo-placeholder" role="img" aria-label="Espacio reservado para fotografía de perfil">
+                <svg viewBox="0 0 160 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="12" y="12" width="136" height="176" rx="8" stroke="currentColor" stroke-opacity="0.22" stroke-dasharray="4 4" />
+                  <circle cx="80" cy="76" r="24" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.55" />
+                  <path d="M40 148C44 123 60 112 80 112C100 112 116 123 120 148" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round" />
+                  <line x1="28" y1="168" x2="132" y2="168" stroke="currentColor" stroke-opacity="0.18" />
+                </svg>
+                <span class="photo-hint">// TU FOTO · 4:5</span>
+              </div>
+            </div>
+
+            <!-- Contenido principal de presentación -->
+            <div class="hero-content">
+              <div class="hero-meta">
+                <span class="mono-tag">// ARTE 3D &amp; VIDEOJUEGOS</span>
+                <span class="meta-asterisk" aria-hidden="true">*</span>
+                <span class="mono-tag">PORTAFOLIO 2026</span>
+              </div>
+
+              <h1 class="hero-title">Bastian Rodriguez</h1>
+              <p class="hero-role">Modelador 3D · Props, Entornos &amp; Assets en Tiempo Real</p>
+
+              <p class="hero-bio">
+                Estudiante de Diseño de Videojuegos enfocado en la creación de assets 3D listos para
+                motor gráfico. Trabajo el ciclo completo desde el modelado hard-surface y orgánico en
+                Blender, pasando por el despliegue UV y texturizado PBR, hasta la integración y
+                optimización final en Unreal Engine.
+              </p>
+
+              <!-- Franja de datos rápidos -->
+              <ul class="hero-highlights" aria-label="Resumen técnico">
+                <li>
+                  <span class="highlight-label">// PIPELINE</span>
+                  <span class="highlight-value">High-to-Low Poly · PBR</span>
+                </li>
+                <li>
+                  <span class="highlight-label">// SOFTWARE</span>
+                  <span class="highlight-value">Blender · Unreal Engine</span>
+                </li>
+                <li>
+                  <span class="highlight-label">// ENFOQUE</span>
+                  <span class="highlight-value">Props &amp; Entornos 3D</span>
+                </li>
+              </ul>
+
+              <div class="hero-actions">
+                <a href="#proyectos" class="btn btn--primary">Ver Proyectos</a>
+                <a href="#contacto" class="btn btn--ghost">Contacto</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Divisor geométrico -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="divider-dot"></span>
+        <span class="divider-line"></span>
+        <span class="divider-star">*</span>
+      </div>
+
+      <!-- =====================================================
+           01 · PERFIL & PIPELINE TÉCNICO
+           ===================================================== -->
+      <section id="perfil" class="section">
+        <div class="spine-node" aria-hidden="true">01</div>
+
+        <header class="section-header">
+          <div class="section-heading-group">
+            <span class="mono-tag">// PERFIL &amp; PIPELINE</span>
+            <h2 class="section-title">Enfoque y flujo de trabajo</h2>
+          </div>
+          <span class="mono-tag section-year">GAME READY //</span>
+        </header>
+
+        <!-- Ficha editorial compacta -->
+        <div class="profile-sheet">
+          <div class="sheet-row">
+            <span class="sheet-label">//ENFOQUE</span>
+            <div class="sheet-value sheet-columns">
+              <span>Modelado Hard-Surface</span>
+              <span>Props &amp; Hero Assets</span>
+              <span>Entornos Modulares</span>
+              <span>Optimización en Tiempo Real</span>
+            </div>
+          </div>
+
+          <div class="sheet-row">
+            <span class="sheet-label">//SOFTWARE</span>
+            <div class="sheet-value sheet-columns">
+              <span>Blender</span>
+              <span>Unreal Engine</span>
+              <span>Flujo PBR (Metallic / Roughness)</span>
+              <span>Baking &amp; UV Unwrapping</span>
+            </div>
+          </div>
+
+          <div class="sheet-row">
+            <span class="sheet-label">//FORMACIÓN</span>
+            <div class="sheet-value">
+              <span>Diseño de Videojuegos — Especialización en Arte 3D y Producción de Assets</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pipeline compacto en 3 columnas numeradas -->
+        <div class="pipeline-grid">
+          <article class="pipeline-card">
+            <div class="pipeline-head pipeline-head--cyan">
+              <span class="pipeline-num">01</span>
+              <span class="pipeline-star" aria-hidden="true">*</span>
+            </div>
+            <div class="pipeline-body">
+              <h3 class="pipeline-title">Modelado &amp; Esculpido</h3>
+              <ul class="pipeline-list">
+                <li>Hard-surface y Sub-D en Blender</li>
+                <li>Flujo High-to-Low Poly</li>
+                <li>Retopología limpia y siluetas legibles</li>
+                <li>Kits modulares y props de escenario</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="pipeline-card">
+            <div class="pipeline-head pipeline-head--violet">
+              <span class="pipeline-num">02</span>
+              <span class="pipeline-star" aria-hidden="true">*</span>
+            </div>
+            <div class="pipeline-body">
+              <h3 class="pipeline-title">UVs &amp; Texturizado PBR</h3>
+              <ul class="pipeline-list">
+                <li>UV Unwrapping con densidad de texel uniforme</li>
+                <li>Baking de Normal, AO y Curvature</li>
+                <li>Materiales PBR Metallic-Roughness</li>
+                <li>Empaquetado de canales ORM y Trim Sheets</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="pipeline-card">
+            <div class="pipeline-head pipeline-head--slate">
+              <span class="pipeline-num">03</span>
+              <span class="pipeline-star" aria-hidden="true">*</span>
+            </div>
+            <div class="pipeline-body">
+              <h3 class="pipeline-title">Motores &amp; Tiempo Real</h3>
+              <ul class="pipeline-list">
+                <li>Integración de assets en Unreal Engine</li>
+                <li>Master Materials e instancias optimizadas</li>
+                <li>LODs, colisiones personalizadas y escala real</li>
+                <li>Iluminación y composición de escenas</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Divisor geométrico -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="divider-dot"></span>
+        <span class="divider-line"></span>
+        <span class="divider-star">*</span>
+      </div>
+
+      <!-- =====================================================
+           02 · GALERÍA DE PROYECTOS 3D (CSS GRID)
+           ===================================================== -->
+      <section id="proyectos" class="section">
+        <div class="spine-node" aria-hidden="true">02</div>
+
+        <header class="section-header">
+          <div class="section-heading-group">
+            <span class="mono-tag">// PROYECTOS 3D</span>
+            <h2 class="section-title">Selección de modelos y entornos</h2>
+          </div>
+          <span class="mono-tag section-year"> 04 proyectos //</span>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Proyecto 01 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/renders/Fuente_Render.png" alt="Fuente de Piedra con Vegetación" loading="lazy" />
+              <div class="render-placeholder">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <ellipse cx="160" cy="136" rx="84" ry="18" stroke="#00e5ff" stroke-opacity="0.45" />
+                  <ellipse cx="160" cy="100" rx="52" ry="12" stroke="#00e5ff" stroke-opacity="0.7" />
+                  <path d="M138 136V62C138 56 182 56 182 62V136" stroke="#e6eaf2" stroke-opacity="0.35" />
+                  <circle cx="160" cy="52" r="14" stroke="#8b5cf6" stroke-opacity="0.85" />
+                </svg>
+                <span class="render-badge">RENDER 16:9</span>
+              </div>
+              <span class="project-index">01</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Blender</span>
+                <span>PBR</span>
+              </div>
+              <h3 class="project-title">Fuente de Piedra con Vegetación</h3>
+              <p class="project-desc">
+                Hero asset de exterior con mezcla de shaders de humedad y musgo.
+              </p>
+              <p class="project-specs">544 Tris · Medium-to-Low Poly · 2K PBR</p>
+            </div>
+          </article>
+
+          <!-- Proyecto 02 -->
+          <article class="project-card">
+            <div class="project-media">
+              <model-viewer
+                src="Assets/3D/Rodriguez_Bastian_E1.glb"
+                alt="Retopología de cara y parte superior en 3D"
+                bounds="tight"
+                camera-target="auto auto auto"
+                camera-orbit="0deg 82deg 105%"
+                field-of-view="24deg"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1"
+                exposure="1"
+                touch-action="pan-y"
+                loading="lazy"
+              ></model-viewer>
+              <span class="project-index">02</span>
+              <span class="viewer-hint">3D · ARRASTRA</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Blender</span>
+                <span>PBR</span>
+              </div>
+              <h3 class="project-title">Retopología de Cara y Parte Superior</h3>
+              <p class="project-desc">
+                Retopología de cara y parte superior de un modelo que tenia 615k tris.
+              </p>
+              <p class="project-specs">5.2k Tris · Retopology</p>
+            </div>
+          </article>
+
+          <!-- Proyecto 03 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/renders/Odradek_Render.png" alt="Odradek Render" loading="lazy" />
+              <div class="render-placeholder">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <polygon points="74,132 160,44 246,132" stroke="#00e5ff" stroke-opacity="0.65" />
+                  <rect x="100" y="96" width="120" height="44" stroke="#e6eaf2" stroke-opacity="0.35" />
+                  <line x1="160" y1="96" x2="160" y2="140" stroke="#8b5cf6" stroke-opacity="0.75" />
+                  <line x1="100" y1="118" x2="220" y2="118" stroke="#00e5ff" stroke-opacity="0.35" />
+                </svg>
+                <span class="render-badge">RENDER 16:9</span>
+              </div>
+              <span class="project-index">03</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Blender</span>
+              </div>
+              <h3 class="project-title">Odradek Death Stranding</h3>
+              <p class="project-desc">
+                Modelado y texturizado de Odradek del videojuego Death Stranding.
+              </p>
+              <p class="project-specs">38 piezas · 57.2k Tris</p>
+            </div>
+          </article>
+
+          <!-- Proyecto 04 -->
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/renders/Marathon_Render.png" alt="Diorama de Marathon" loading="lazy" />
+              <div class="render-placeholder">
+                <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M36 144L104 68L142 108L192 52L284 144" stroke="#e6eaf2" stroke-opacity="0.38" />
+                  <rect x="142" y="88" width="36" height="56" rx="18" stroke="#00e5ff" stroke-opacity="0.85" />
+                  <circle cx="222" cy="54" r="18" stroke="#8b5cf6" stroke-opacity="0.7" />
+                </svg>
+                <span class="render-badge">RENDER 16:9</span>
+              </div>
+              <span class="project-index">04</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Blender</span>
+              </div>
+              <h3 class="project-title">Diorama de Marathon</h3>
+              <p class="project-desc">
+                Diorama con iluminación volumétrica del videojuego Marathon.
+              </p>
+              <p class="project-specs">Blender · High Poly · 133.8k Tris</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Divisor geométrico -->
+      <div class="section-divider" aria-hidden="true">
+        <span class="divider-dot"></span>
+        <span class="divider-line"></span>
+        <span class="divider-star">*</span>
+      </div>
+
+      <!-- =====================================================
+           03 · CONTACTO SIMPLIFICADO
+           ===================================================== -->
+      <section id="contacto" class="section contact-section">
+        <div class="spine-node" aria-hidden="true">03</div>
+
+        <header class="section-header">
+          <div class="section-heading-group">
+            <span class="mono-tag">// CONTACTO</span>
+            <h2 class="section-title">Conversemos sobre un proyecto</h2>
+          </div>
+          <span class="mono-tag section-year">DISPONIBLE //</span>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Datos directos y enlaces -->
+          <div class="contact-info">
+            <p class="contact-lead">
+              Abierto a colaboraciones en arte 3D, producción de props, entornos para videojuegos y
+              oportunidades junior o freelance.
+            </p>
+
+            <a href="mailto:bastian.rodriguez.m@gmail.com" class="contact-email">
+              bastian.rodriguez.m@gmail.com
+            </a>
+
+            <nav class="social-links" aria-label="Redes profesionales">
+              <a href="https://www.linkedin.com/in/basti-rdgz-441942441/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://github.com/BastiRdgz" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </nav>
+          </div>
+
+          <!-- Formulario visual limpio (solo HTML/CSS) -->
+          <form class="contact-form" action="mailto:bastian.rodriguez.m@gmail.com" method="post" enctype="text/plain">
+            <div class="form-field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre o estudio" required />
+            </div>
+
+            <div class="form-field">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntame brevemente sobre el proyecto..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER CON NODO TERMINAL EN LA COLUMNA VERTICAL
+         ========================================================= -->
+    <footer class="site-footer">
+      <div class="spine-terminal" aria-hidden="true"></div>
+      <div class="footer-inner">
+        <p>© 2026 Bastian Rodriguez — Modelado 3D &amp; Desarrollo de Videojuegos</p>
+        <a href="#inicio" class="back-to-top">Volver arriba ↑</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
